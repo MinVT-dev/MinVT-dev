@@ -5,7 +5,8 @@
   <a href="https://www.youtube.com/@Min_VT"><img src="assets/youtube.svg" height="44" alt="YouTube: @Min_VT"></a>
   <a href="https://x.com/min_vt94555"><img src="assets/x.svg" height="44" alt="X: @min_vt94555"></a>
   <br>
-  <a href="https://github.com/sponsors/MinVT-dev"><img src="assets/sponsor.svg" height="44" alt="Sponsor me on GitHub"></a>
   <a href="https://ko-fi.com/min_vt"><img src="assets/kofi.svg" height="44" alt="Support me on Ko-fi"></a>
   <a href="https://www.patreon.com/Striasmin"><img src="assets/patreon.svg" height="44" alt="Support me on Patreon"></a>
+  <br>
+  <a href="https://github.com/sponsors/MinVT-dev"><img src="assets/sponsor.svg" height="44" alt="Sponsor me on GitHub"></a>
 </p>
