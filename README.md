@@ -10,3 +10,13 @@
   <br>
   <a href="https://github.com/sponsors/MinVT-dev"><img src="assets/sponsor.svg" height="44" alt="Sponsor me on GitHub"></a>
 </p>
+
+<h3 align="center">💜 My supporters</h3>
+
+<p align="center">
+  <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><img src="https://github.com/Enholio.png?size=128" width="64" alt="Enholio's logo"></a>
+  <br>
+  <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><b>Enholio</b></a>
+  <br>
+  <sub>Thank you so much!</sub>
+</p>
