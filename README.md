@@ -13,10 +13,19 @@
 
 <h3 align="center">💜 My supporters</h3>
 
+<table align="center">
+  <tr>
+    <td align="center" width="134">
+      <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><img src="https://github.com/Enholio.png?size=128" width="64" alt="Enholio's logo"></a><br>
+      <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><b>Enholio</b></a>
+    </td>
+    <td align="center" width="134">
+      <a href="https://github.com/MunashiKitsune" title="MunashiKitsune on GitHub: https://github.com/MunashiKitsune"><img src="https://github.com/MunashiKitsune.png?size=128" width="64" alt="MunashiKitsune's profile picture"></a><br>
+      <a href="https://github.com/MunashiKitsune" title="MunashiKitsune on GitHub: https://github.com/MunashiKitsune"><b>MunashiKitsune</b></a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><img src="https://github.com/Enholio.png?size=128" width="64" alt="Enholio's logo"></a>
-  <br>
-  <a href="https://github.com/Enholio" title="Enholio on GitHub: https://github.com/Enholio"><b>Enholio</b></a>
-  <br>
   <sub>Thank you so much!</sub>
 </p>
